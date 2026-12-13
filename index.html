@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Jar | Keep the little things</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Memory Jar home">
+        <span class="brand-icon">✿</span>
+        <span>memory jar</span>
+      </a>
+      <span class="top-note">a little place for your favorite moments</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Some moments<br>deserve to <em>stay.</em></h1>
+        <p class="intro">Save the small joys, kind words, unexpected adventures, and memories you never want to forget.</p>
+        <a class="hero-link" href="#add-memory">＋ Add a memory</a>
+      </div>
+      <div class="jar-art" aria-hidden="true">
+        <div class="sparkle sparkle-one">✦</div>
+        <div class="sparkle sparkle-two">✧</div>
+        <div class="jar-lid"></div>
+        <div class="jar">
+          <span class="jar-heart">♡</span>
+          <span class="jar-label">little<br>moments</span>
+          <span class="paper paper-one">✿</span>
+          <span class="paper paper-two">★</span>
+          <span class="paper paper-three">♡</span>
+          <span class="paper paper-four">✧</span>
+        </div>
+        <p class="jar-caption">your memories, all in one place</p>
+      </div>
+    </section>
+
+    <section class="form-section" id="add-memory">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A MOMENT TO KEEP</p>
+          <h2>Add to your jar</h2>
+        </div>
+        <span class="tiny-flower">✿</span>
+      </div>
+
+      <form id="memory-form" class="memory-form">
+        <div class="form-row">
+          <label>
+            Memory title
+            <input id="memory-title" type="text" maxlength="60" placeholder="e.g. A day worth remembering" required>
+          </label>
+          <label>
+            Date
+            <input id="memory-date" type="date" required>
+          </label>
+        </div>
+        <label>
+          What made this moment special?
+          <textarea id="memory-note" rows="3" maxlength="300" placeholder="Write a little note to your future self..." required></textarea>
+        </label>
+        <div class="form-bottom">
+          <label class="mood-label">
+            Choose a feeling
+            <select id="memory-mood">
+              <option value="😊 Happy">😊 Happy</option>
+              <option value="🥰 Loved">🥰 Loved</option>
+              <option value="🌿 Peaceful">🌿 Peaceful</option>
+              <option value="🎉 Excited">🎉 Excited</option>
+              <option value="🥹 Grateful">🥹 Grateful</option>
+              <option value="✨ Proud">✨ Proud</option>
+            </select>
+          </label>
+          <button class="save-button" type="submit">Save memory <span>↗</span></button>
+        </div>
+        <p id="form-message" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="collection">
+      <div class="section-heading collection-heading">
+        <div>
+          <h2>Memories in your jar <span id="memory-count" class="count">0</span></h2>
+        </div>
+      </div>
+      <div id="memory-list" class="memory-grid">
+        <div class="empty-state">
+          <span>♡</span>
+          <h3>Your jar is waiting</h3>
+          <p>Save your first memory and it will appear here.</p>    
+        </div>
+      </div>
+    </section>
+
+    <footer>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
