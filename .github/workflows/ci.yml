@@ -1,0 +1,29 @@
+name: Website CI Checks
+
+on:
+  pull_request:
+    branches:
+      - develop
+  push:
+    branches:
+      - develop
+
+jobs:
+  validate-website:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository code
+        uses: actions/checkout@v4
+
+      - name: Check required website files exist
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f script.js
+          echo "All core HTML, CSS, and JS files are present."
+
+      - name: Check JavaScript syntax
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node --check script.js
