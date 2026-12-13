@@ -10,7 +10,6 @@ const formMessage = document.getElementById("form-message");
 const STORAGE_KEY = "memoryJarEntries";
 let memories = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
 
-// Set today's date as the default date.
 dateInput.value = new Date().toISOString().split("T")[0];
 
 function saveMemories() {
